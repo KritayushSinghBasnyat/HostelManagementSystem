@@ -1,0 +1,12 @@
+{
+  "name": "bea/hostel-qa",
+  "description": "External QA tools for the Hostel Management System",
+  "type": "project",
+  "require-dev": {
+    "phpunit/phpunit": "^11.5",
+    "phpstan/phpstan": "^2.1"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

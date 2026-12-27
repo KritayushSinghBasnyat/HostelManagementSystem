@@ -1,0 +1,9 @@
+parameters:
+    level: 0
+    phpVersion: 80200
+    paths:
+        - C:/xampp/qa/HostelManagementsystem/tests/unit
+    bootstrapFiles:
+        - C:/xampp/qa/HostelManagementsystem/vendor/autoload.php
+        - C:/xampp/htdocs/HostelManagementsystem-test/hostel/includes/password_security.php
+    tmpDir: C:/xampp/qa/HostelManagementsystem/.cache/phpstan-tests

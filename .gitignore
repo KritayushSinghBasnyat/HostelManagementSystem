@@ -1,0 +1,25 @@
+﻿# Local database configuration and secrets
+hostel/includes/config.php
+hostel/admin/includes/config.php
+*.env
+*.log
+
+# SQL files: review before publishing
+SQL File/
+
+# Local development and test artifacts
+vendor/
+.composer/
+.phpunit.cache/
+.cache/
+coverage/
+private/
+account-recovery/
+composer.phar
+
+# Backups, editor temporary files, and OS metadata
+*.bak
+*.bak_*
+~$*
+.DS_Store
+Thumbs.db

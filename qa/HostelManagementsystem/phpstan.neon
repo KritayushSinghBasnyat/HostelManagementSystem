@@ -1,0 +1,6 @@
+parameters:
+    level: 0
+    phpVersion: 80200
+    paths:
+        - C:/xampp/htdocs/HostelManagementsystem-test/hostel
+    tmpDir: C:/xampp/qa/HostelManagementsystem/.cache/phpstan-app
